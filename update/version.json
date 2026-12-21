@@ -1,0 +1,15 @@
+﻿{
+  "name": "FerOS WinPhone 8.1",
+  "version": "0.1.0",
+  "channel": "dev",
+  "target": {
+    "device": "RM-1092",
+    "os": "8.10.14234.375"
+  },
+  "notes": "Первый экспериментальный релиз (в разработке).",
+  "modules": [],
+  "package": {
+    "type": "manual",
+    "url": ""
+  }
+}
