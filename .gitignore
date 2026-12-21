@@ -1,0 +1,8 @@
+﻿*.ffu
+*.img
+*.bin
+*.vhd
+*.vhdx
+*.zip
+*.7z
+/work/
