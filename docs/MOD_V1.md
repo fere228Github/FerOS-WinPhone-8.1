@@ -1,6 +1,16 @@
-# FerOS WinPhone 8.1 — мод v1 (MainOS)
+# FerOS WinPhone 8.1 — мод v1 (MainOS, RM-1090)
 
-Статус: **образ MainOS модифицирован и проверен, на телефон ещё не прошивался.**
+Статус: **образ MainOS для RM-1090 модифицирован и проверен, на телефон ещё не прошивался.**
+
+## Базовая прошивка
+
+- Устройство: Microsoft Lumia 535 Dual SIM (RM-1090)
+- Product Code: `059W6D9` (RM-1090 VAR EURO 6A CV)
+- Файл: `RM1090_02074.00000.15234.28006_RETAIL_prod_signed_1010_026120_000-BY_MV.ffu`
+- Версия ОС: `8.10.14234.375`
+- Размер: `1 832 386 560` байт
+- MD5: `f936fc8a877cff8a7ff450b435ad0e92`
+- Источник: Internet Archive (`lumiadb2`)
 
 ## Что изменено в образе MainOS
 
@@ -41,17 +51,15 @@
 - `PhoneManufacturerDisplayName` = `FerOS`
 - `PhoneModelName` = `FerOS WinPhone 8.1`
 - `PhoneOEMSupportLink` = `https://github.com/fere228Github/FerOS-WinPhone-8.1`
-- Аппаратные идентификаторы (`PhoneManufacturer`, `PhoneHardwareVariant`, `PhoneManufacturerModelName`) оставлены без изменений для совместимости.
+- Аппаратные идентификаторы (`PhoneManufacturer`, `PhoneHardwareVariant`, `PhoneManufacturerModelName` = `RM-1090_1010`) оставлены без изменений для совместимости.
 
-### 3. Деблоат (удалено 61 файл из MainOS)
+### 3. Деблоат
 
-Удалены пакеты и связанные с ними лицензии/провижининг/миграционные описания:
-- WeChat, BBM, LINE, Facebook, GameHub
-- mixradio, care, devicehubspiderman
-- Bing Finance / News / Sports / Weather / Travel
+Для RM-1090 удалено **39 файлов** (в этой EURO-сборке отсутствовали 22 файла из общего списка RM-1092, в PKG-варианте их не было):
+- Facebook, Bing Finance / News / Sports / Weather / Travel
 - Food & Drink, Health & Fitness
 - Feedback (приложение)
-- Switch2 (миграция)
+- Switch2, devicehubspiderman
 
 Системные приложения (камера, FileManager, VCLibs, PlayReady, настройки экрана/звука/сети, Regulatory и др.) оставлены.
 
@@ -61,15 +69,16 @@
 2. WSL Debian + `ntfs-3g`: образ смонтирован read-write.
 3. `hivex` (Python): правки реестра (`SOFTWARE`, `SYSTEM`, `DEFAULT`).
 4. Удаление файлов пакетов/провижининга из NTFS-образа.
-5. Проверка: `ntfsfix -n`, чтение реестра, листинг 7-Zip.
+5. Проверка: `ntfsfix -n`, чтение реестра, SHA-256.
 
 ## Артефакты (в рабочей папке, не в git)
 
-- `work/FerOS-v1/MainOS.bin` — модифицированный раздел
-- SHA-256: `F3C6D898A3708BBDC526FA5A583B2061BBBE008DFF167033EB96D519E63F268A`
+- `work/FerOS-v1-rm1090/MainOS.bin` — модифицированный раздел RM-1090
+- SHA-256: `3D6CC840EA7403BE2D4AFE8FE80B44B172B0981E3F7128284CBCFD2A1769C1FA`
+- `work/FerOS-v1-rm1090/FerOS-WinPhone-8.1-v1-RM1090.zip` — Custom ROM ZIP для WPinternals
 
 ## Следующие шаги
 
 1. Сделать бэкап телефона (обязательно).
-2. Подготовить Custom ROM ZIP для `WPinternals -FlashCustomROM`.
-3. Прошить на Lumia 535 и проверить загрузку/работу.
+2. Прошить Custom ROM ZIP через `WPinternals -FlashCustomROM`.
+3. Проверить загрузку/работу.
