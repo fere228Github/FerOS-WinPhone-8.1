@@ -1,12 +1,13 @@
 ﻿{
   "name": "FerOS WinPhone 8.1",
-  "version": "0.1.0",
-  "channel": "dev",
+  "version": "0.2.0",
+  "channel": "stable",
   "target": {
-    "device": "RM-1092",
+    "device": "RM-1090",
+    "product_code": "059W6D9",
     "os": "8.10.14234.375"
   },
-  "notes": "Первый экспериментальный релиз (в разработке).",
+  "notes": "FerOS v2: дополнительный деблоат и оптимизация служб. Прошито и проверено на Lumia 535 (RM-1090).",
   "modules": [],
   "package": {
     "type": "manual",
