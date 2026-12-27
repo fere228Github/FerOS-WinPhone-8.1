@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FerOS — сертификаты</title>
+<style>
+body { background:#0f0f0f; color:#fff; font-family:Segoe UI,Arial,sans-serif; padding:16px; margin:0; }
+h1 { color:#ffd600; font-size:22px; margin:18px 0 8px; }
+h2 { color:#ffd600; font-size:18px; margin:22px 0 6px; border-bottom:1px solid #333; padding-bottom:6px; }
+p { color:#bbb; line-height:1.35; }
+a.btn { display:block; margin:10px 0; padding:14px 12px; background:#1b1b1b; border:1px solid #333; border-radius:10px; color:#fff; text-decoration:none; font-size:17px; }
+a.btn span.num { color:#ffd600; font-weight:bold; }
+a.btn small { display:block; color:#999; font-size:13px; margin-top:4px; }
+.note { background:#1b1b1b; border-left:4px solid #ffd600; padding:10px 12px; margin:12px 0; color:#ddd; }
+</style>
+</head>
+<body>
+<h1>FerOS — сертификаты для HTTPS</h1>
+<div class="note">Нажимайте на сертификаты по порядку и подтверждайте установку. Установите все 21 — после этого перезапускать телефон не нужно.</div>
+
+<h2>Базовые</h2>
+<a class="btn" href="isrgrootx1.cer"><span class="num">1.</span> ISRG Root X1 (Let's Encrypt)<small>Root · сайты Let's Encrypt (RSA)</small></a>
+<a class="btn" href="isrgrootx2.cer"><span class="num">2.</span> ISRG Root X2 (Let's Encrypt)<small>Root · сайты Let's Encrypt (ECDSA)</small></a>
+<a class="btn" href="DigiCertGlobalRootG2.cer"><span class="num">3.</span> DigiCert Global Root G2<small>Root · сайты DigiCert</small></a>
+<a class="btn" href="DigiCertGlobalRootG3.cer"><span class="num">4.</span> DigiCert Global Root G3<small>Root · сайты DigiCert (ECDSA)</small></a>
+<a class="btn" href="gtsr1.cer"><span class="num">5.</span> GTS Root R1 (Google Trust Services)<small>Root · сайты на сертификатах Google Trust Services</small></a>
+<a class="btn" href="gtsr2.cer"><span class="num">6.</span> GTS Root R2 (Google Trust Services)<small>Root · резервная цепочка Google Trust Services</small></a>
+<a class="btn" href="AmazonRootCA1.cer"><span class="num">7.</span> Amazon Root CA 1<small>Root · Amazon / CloudFront</small></a>
+<a class="btn" href="root-r3.cer"><span class="num">8.</span> GlobalSign Root CA - R3<small>Root · старая кросс-подпись GlobalSign</small></a>
+
+<h2>Sectigo / USERTrust / SSL.com</h2>
+<a class="btn" href="SectigoPublicServerAuthenticationRootE46.cer"><span class="num">9.</span> Sectigo Public Server Authentication Root E46<small>Root · GitHub и другие сайты Sectigo (ECDSA)</small></a>
+<a class="btn" href="SectigoPublicServerAuthenticationRootR46.cer"><span class="num">10.</span> Sectigo Public Server Authentication Root R46<small>Root · GitHub и другие сайты Sectigo (RSA)</small></a>
+<a class="btn" href="USERTrustECCCertificationAuthority.cer"><span class="num">11.</span> USERTrust ECC Certification Authority<small>Root · кросс-подпись Sectigo E46</small></a>
+<a class="btn" href="USERTrustRSACertificationAuthority.cer"><span class="num">12.</span> USERTrust RSA Certification Authority<small>Root · кросс-подпись Sectigo R46</small></a>
+<a class="btn" href="SSLcomTLSECCRootCA2022.cer"><span class="num">13.</span> SSL.com TLS ECC Root CA 2022<small>Root · сайты SSL.com (ECDSA)</small></a>
+<a class="btn" href="SSLcomTLSRSARootCA2022.cer"><span class="num">14.</span> SSL.com TLS RSA Root CA 2022<small>Root · сайты SSL.com (RSA)</small></a>
+
+<h2>GlobalSign / Яндекс</h2>
+<a class="btn" href="GlobalSignRootE46.cer"><span class="num">15.</span> GlobalSign Root E46<small>Root · Яндекс (yandex.ru, ya.ru, id.yandex.ru)</small></a>
+<a class="btn" href="GlobalSignRootR46.cer"><span class="num">16.</span> GlobalSign Root R46<small>Root · Яндекс (mail.yandex.ru, passport.yandex.ru)</small></a>
+<a class="btn" href="GlobalSignGCCE46OVTLSCA2025.cer"><span class="num">17.</span> GlobalSign GCC E46 OV TLS CA 2025<small>Intermediate · ECDSA-цепочка Яндекса</small></a>
+<a class="btn" href="GlobalSignGCCR46OVTLSCA2025.cer"><span class="num">18.</span> GlobalSign GCC R46 OV TLS CA 2025<small>Intermediate · RSA-цепочка Яндекса</small></a>
+
+<h2>HARICA / Dzen</h2>
+<a class="btn" href="HARICATLSECCRootCA2021.cer"><span class="num">19.</span> HARICA TLS ECC Root CA 2021<small>Root · dzen.ru и другие сайты HARICA</small></a>
+<a class="btn" href="HellenicECCRootCA2015.cer"><span class="num">20.</span> Hellenic Academic and Research Institutions ECC RootCA 2015<small>Root · кросс-подпись HARICA 2021</small></a>
+<a class="btn" href="HARICADVTLSSECIntermediate.cer"><span class="num">21.</span> HARICA DV TLS ECC<small>Intermediate · промежуточный для dzen.ru</small></a>
+
+<p><small>FerOS WinPhone 8.1 · публичные корневые и промежуточные сертификаты, без приватных ключей.</small></p>
+</body>
+</html>
